@@ -1,6 +1,6 @@
 # Aref Koohzadi
 
-Full-Stack Developer · Senior Front-End Game Developer
+Web Developer · Full-Stack Developer
 
 aref.koohzadi@gmail.com
 +98 905 216 6314
@@ -12,11 +12,9 @@ aref.koohzadi@gmail.com
 
 ## Professional Summary
 
-TypeScript developer working across web applications and game clients.
+Web developer focused on Vue 3 and JavaScript.
 
 Since April 2026, Full-Stack Developer at Fidarkaran. Shipped Vue 3 and JavaScript interface work on an industrial equipment monitoring dashboard, plus targeted Node.js and Express API changes.
-
-From October 2020 to February 2026, Senior Front-End Game Developer at Boomerang Studios. Shipped 30+ slot games and multiple Keno games for Light & Wonder, SG Digital, Lightning Box, and GamesLab.
 
 Background in Numerical Analysis, with mathematical modeling in MATLAB.
 
@@ -25,7 +23,6 @@ Background in Numerical Analysis, with mathematical modeling in MATLAB.
 ## Technical Skills
 
 ### Languages
-- TypeScript
 - JavaScript
 - HTML5
 - CSS3
@@ -34,13 +31,12 @@ Background in Numerical Analysis, with mathematical modeling in MATLAB.
 - Vue 3
 - Vite
 - Vue Router
+- Vuex
 - Tailwind CSS
 - Chart.js
 - Node.js
 - Express
-- PixiJS
-- WebGL
-- Spine Animation
+- Axios
 
 ### Tools
 - Git
@@ -52,11 +48,12 @@ Background in Numerical Analysis, with mathematical modeling in MATLAB.
 - Component-Based Architecture
 - Responsive UI
 - Performance Optimization
+- Pull-request workflow
+- Conventional Commits
 
 ### Other Skills
 - MATLAB
 - Numerical Methods
-- Asset Integration
 
 ---
 
@@ -70,18 +67,6 @@ Apr 2026 – Present
 - Built Chart.js time-series and spectrum controls: fullscreen, zoom, empty states, date range, and cursor readouts
 - Shipped an asset tree with skeleton loading and live status, including the API for that tree, plus Express changes for log pagination, startup when a document database is unavailable, organization name checks, and session-ended messaging
 - Delivered the work in small pull requests: 89 merged between April and October 2026, using Conventional Commits
-
-### Boomerang Studios — Senior Front-End Game Developer
-Remote (Australia-based)
-Oct 2020 – Feb 2026
-
-- Developed, optimized, and launched 30+ slot games and multiple Keno games for Light & Wonder, SG Digital, Lightning Box, and GamesLab
-- Built reusable front-end systems using TypeScript, PixiJS, and Vue.js
-- Implemented responsive and interactive user interfaces for internal tools
-- Optimized rendering performance across desktop and mobile browsers
-- Collaborated with artists, backend developers, designers, and QA teams
-- Created debugging and animation preview tools
-- Participated in Agile development workflows
 
 ---
 
@@ -97,7 +82,6 @@ Sep 2013 – Aug 2016
 
 ## Languages
 
-- Persian — Native
 - English — Professional Working Proficiency
 
 ---
